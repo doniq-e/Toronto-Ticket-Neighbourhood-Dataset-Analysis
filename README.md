@@ -1,4 +1,4 @@
-# Toronto-Ticket-Neighbourhood-Dataset-Analysis
+# Toronto Ticket Neighbourhood Dataset Analysis
 
 An analysis of traffic offence tickets issued across Toronto's neighbourhoods, using Python, pandas, SQLAlchemy and MariaDB. 
 This is my individual portion for a school group project analyzing neighbourhood characteristics.
